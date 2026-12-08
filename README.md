@@ -5,6 +5,8 @@
 ### - HTML, CSS & JavaScript<br>- Complete Android App Development<br>- E-commerce Website Development
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1DH6KD9SNy/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@apps_create?si=8fxwPc-mzEOy5E6t) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:didarul.islam.78645@gmail.com) 
+
+<div alin="center">
 ## 💻 Tech Stack:
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) 
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
@@ -13,16 +15,9 @@
 
 ## 🌱 Always learning new technologies and building creative projects.
 ## 💡 Turning ideas into reality through code!
+</div>
 
 <div align="center">
-
-# 🎮 Arrow Puzzle GAME
-
-<img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black">
-
-<br><br>
 
 <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square">
 <img src="https://img.shields.io/badge/Platform-Web-lightgrey?style=flat-square">
