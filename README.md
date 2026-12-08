@@ -17,3 +17,91 @@
 ## 📊 GitHub Stats:
 
 ## My Project:
+<div align="center">
+
+# 🎮 TIC TAC TOE GAME
+
+### A Fun & Interactive X-O Game
+
+<img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white">
+<img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white">
+<img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=black">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square">
+<img src="https://img.shields.io/badge/Platform-Web-lightgrey?style=flat-square">
+<img src="https://img.shields.io/badge/Mode-Offline-green?style=flat-square">
+
+</div>
+
+---
+
+## 📌 About The Project
+
+Tic Tac Toe is a simple and interactive two-player game.
+Players take turns marking X and O on a 3×3 board.
+The first player to match three marks wins!
+
+## ✨ Features
+
+- 🎮 Two Player Game
+- 📱 Mobile Responsive Design
+- 🌙 Modern Dark UI
+- ⚡ Fast Performance
+- 🔄 Restart Game Option
+- 📴 Offline Support
+- 🏆 Winner Detection
+- 🤝 Draw Detection
+
+## 🛠️ Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| HTML5 | Structure |
+| CSS3 | Design |
+| JavaScript | Game Logic |
+
+## 📸 Game Preview
+
+<div align="center">
+
+<img src="YOUR_GAME_SCREENSHOT_URL" width="300">
+
+</div>
+
+## 🚀 Live Demo
+
+<div align="center">
+
+[▶ PLAY GAME](YOUR_GITHUB_PAGES_LINK)
+
+</div>
+
+## 📂 Installation
+
+1. Download or Clone this repository.
+2. Open `index.html`.
+3. Start playing!
+
+## 👨‍💻 Developer
+
+**MD. DIDARUL ISLAM DHRUBO**
+
+CST Student | Web & Android App Developer
+
+Sherpur Polytechnic Institute, Bangladesh.
+
+## 📬 Connect With Me
+
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/MD-DIDARUL-ISLAM-DHRUBO)
+
+---
+
+<div align="center">
+
+### ⭐ If you like this project, give it a Star!
+
+**Made with ❤️ by MD. DIDARUL ISLAM DHRUBO**
+
+</div>
