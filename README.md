@@ -15,11 +15,9 @@
 ## 💡 Turning ideas into reality through code!
 
 ## 📊 GitHub Stats:
-
-## My Project:
 <div align="center">
 
-# 🎮 TIC TAC TOE GAME
+# 🎮 Arrow Puzzle GAME
 
 ### A Fun & Interactive X-O Game
 
@@ -74,7 +72,7 @@ The first player to match three marks wins!
 
 <div align="center">
 
-[▶ PLAY GAME](YOUR_GITHUB_PAGES_LINK)
+[▶ PLAY GAME](https://github.com/alexander78645/Arrow-Escape-/releases/download/1.0/Arrow-Escape.apk)
 
 </div>
 
@@ -94,7 +92,7 @@ Sherpur Polytechnic Institute, Bangladesh.
 
 ## 📬 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github)](https://github.com/MD-DIDARUL-ISLAM-DHRUBO)
+[![GitHub](https://github.com/didarul28)
 
 ---
 
