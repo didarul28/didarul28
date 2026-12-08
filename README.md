@@ -12,6 +12,6 @@
 ## 📊 GitHub Stats:
 
 ## My Project:
-<img src="https://res.cloudinary.com/dmjzfncfi/image/upload/v1790780203/pika-store/zspsi4hjcseutixrg6cv.png" width="200">
+<img src="https://res.cloudinary.com/dmjzfncfi/image/upload/v1790780203/pika-store/zspsi4hjcseutixrg6cv.png" width="400">
 ---
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
