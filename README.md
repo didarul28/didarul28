@@ -1,6 +1,7 @@
 ![MD. DIDARUL ISLAM DHRUBO](https://res.cloudinary.com/dmjzfncfi/image/upload/v1796705021/zvyoej0ksrwmmk7dlzo0.png)
 # MD. DIDARUL ISLAM DHRUBO 
-## 💻 About Me: <br> - 🎓 Studying Computer Science & Technology (CST) <br>- 🏫 Sherpur Polytechnic Institute <br> - 🌐 Web Developer <br> - 📱 Android App Developer
+## 💻 About Me: 
+## - 🎓 Studying Computer Science & Technology (CST) <br>- 🏫 Sherpur Polytechnic Institute <br> - 🌐 Web Developer <br> - 📱 Android App Developer
 ## - HTML, CSS & JavaScript<br>- Complete Android App Development<br>- E-commerce Website Development
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/https://www.facebook.com/share/1DH6KD9SNy/) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@https://youtube.com/@apps_create?si=8fxwPc-mzEOy5E6t) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:didarul.islam.78645@gmail.com) 
