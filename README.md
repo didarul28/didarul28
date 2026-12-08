@@ -32,26 +32,6 @@
 <img src="https://img.shields.io/badge/Mode-Offline-green?style=flat-square">
 
 </div>
-
----
-
-## 📌 About The Project
-
-Tic Tac Toe is a simple and interactive two-player game.
-Players take turns marking X and O on a 3×3 board.
-The first player to match three marks wins!
-
-## ✨ Features
-
-- 🎮 Two Player Game
-- 📱 Mobile Responsive Design
-- 🌙 Modern Dark UI
-- ⚡ Fast Performance
-- 🔄 Restart Game Option
-- 📴 Offline Support
-- 🏆 Winner Detection
-- 🤝 Draw Detection
-
 ## 🛠️ Technologies Used
 
 | Technology | Purpose |
