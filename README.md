@@ -15,9 +15,6 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
-## 🌱 Always learning new technologies and building creative projects.
-## 💡 Turning ideas into reality through code!
-
 </div>
 
 <div align="center">
@@ -36,15 +33,8 @@
 | CSS3 | Design |
 | JavaScript | Game Logic |
 
-## 📸 Game Preview
 
-<div align="center">
-
-<img src="YOUR_GAME_SCREENSHOT_URL" width="300">
-
-</div>
-
-## 🚀 Live Demo
+## 🚀 Game Download
 
 <div align="center">
 
@@ -70,7 +60,8 @@ Sherpur Polytechnic Institute, Bangladesh.
 
 [![GitHub](https://github.com/didarul28)
 
----
+## 🌱 Always learning new technologies and building creative projects.
+## 💡 Turning ideas into reality through code!
 
 <div align="center">
 
