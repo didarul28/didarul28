@@ -14,12 +14,9 @@
 ## 🌱 Always learning new technologies and building creative projects.
 ## 💡 Turning ideas into reality through code!
 
-## 📊 GitHub Stats:
 <div align="center">
 
 # 🎮 Arrow Puzzle GAME
-
-### A Fun & Interactive X-O Game
 
 <img src="https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5&logoColor=white">
 <img src="https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3&logoColor=white">
